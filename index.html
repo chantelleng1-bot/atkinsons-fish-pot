@@ -159,6 +159,13 @@ section{padding:88px 0}
 .hours-table tr.today td{color:var(--sun);font-weight:600}
 .map{border-radius:24px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
 .map{display:flex}
+.visit-side{display:flex;flex-direction:column;gap:20px;min-width:0}
+.visit-side .map{flex:1}
+.wifi-photo{margin:0;border-radius:24px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.wifi-photo img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.wifi-photo figcaption{padding:14px 20px;display:flex;flex-direction:column;gap:2px}
+.wifi-photo figcaption b{font:700 1.1rem "Fraunces",serif;color:var(--ink)}
+.wifi-photo figcaption span{color:var(--muted);font-size:.95rem}
 .map-card{display:flex;flex-direction:column;width:100%;text-decoration:none;color:var(--ink)}
 .map-card svg{width:100%;flex:1;min-height:300px;display:block}
 .map-card span{padding:16px 20px;font-weight:600;color:var(--sea);border-top:1px solid var(--line)}
@@ -329,7 +336,6 @@ footer strong{color:#fff;font-family:"Fraunces",serif;font-size:1.1rem}
       <figure class="shot reveal"><button type="button" aria-label="View larger: Fresh June Plum &amp; Starfruit Natural Juice"><img loading="lazy" src="images/photo-15.webp" alt="A bottle of fresh golden June Plum and starfruit juice with a green cap on a yellow and red tiled table."></button><figcaption><b>Fresh June Plum &amp; Starfruit Natural Juice</b><span>Tangy June Plum and sweet starfruit, freshly blended and served cold.</span></figcaption></figure>
       <figure class="shot reveal"><button type="button" aria-label="View larger: Fresh Beetroot Natural Juice"><img loading="lazy" src="images/photo-16.webp" alt="A bottle of deep purple fresh beetroot juice with a blue cap on a yellow tiled table."></button><figcaption><b>Fresh Beetroot Natural Juice</b><span>Rich, earthy beetroot juice, freshly made and chilled.</span></figcaption></figure>
       <figure class="shot reveal"><button type="button" aria-label="View larger: Hot Teas"><img loading="lazy" src="images/photo-17.webp" alt="A rack of boxed teas, including ginger, ginger with lemongrass, Red Rose, Realitea, peppermint and cerasee, with cups stacked above."></button><figcaption><b>Hot Teas</b><span>Ginger, Ginger with Lemongrass, Red Rose, Realitea, Peppermint or Cerasee — $150 JMD a cup.</span></figcaption></figure>
-      <figure class="shot reveal"><button type="button" aria-label="View larger: Wi-Fi available"><img loading="lazy" src="images/photo-18.webp" alt="A framed sign at Atkinson's Fish Pot reading Have a beer and enjoy the WiFi, with a beach, a plate of fish and a Wi-Fi symbol."></button><figcaption><b>Stay a While, We Have Wi-Fi</b><span>Grab a cold drink, enjoy your meal and get online while you eat.</span></figcaption></figure>
       <figure class="shot reveal"><button type="button" aria-label="View larger: Callaloo &amp; Boiled Food"><img loading="lazy" src="images/photo-10.webp" alt="A takeaway box with steamed callaloo, boiled dumpling, yam, green banana and two fried dumplings."></button><figcaption><b>Callaloo &amp; Boiled Food</b><span>Steamed callaloo with boiled dumplings, yam, green banana and fried dumplings.</span></figcaption></figure>
       <figure class="shot reveal"><button type="button" aria-label="View larger: Brown Stew Fish"><img loading="lazy" src="images/photo-11.webp" alt="Brown stew fish in a rich gravy with onions, sweet peppers and carrots, served with rice and peas and steamed callaloo and cabbage on a white plate."></button><figcaption><b>Brown Stew Fish</b><span>Fish simmered in a rich brown gravy with onions and peppers, with rice and peas and steamed vegetables.</span></figcaption></figure>
       <figure class="shot reveal"><button type="button" aria-label="View larger: Curried Lobster &amp; Fried Shrimp"><img loading="lazy" src="images/photo-12.webp" alt="A plate of curried lobster with steamed vegetables next to a platter of fried shrimp, fries and steamed cabbage on a colourful tiled table."></button><figcaption><b>Curried Lobster &amp; Fried Shrimp</b><span>Curried lobster with steamed veg, and crispy fried shrimp with fries — served on our tiled tables.</span></figcaption></figure>
@@ -390,11 +396,14 @@ footer strong{color:#fff;font-family:"Fraunces",serif;font-size:1.1rem}
           </table>
         </div>
       </div>
+      <div class="visit-side">
       <div class="map reveal">
         <a class="map-card" href="https://www.google.com/maps/search/?api=1&query=Atkinson%27s+Fish+Pot+White+River+Ocho+Rios+Jamaica" target="_blank" rel="noopener">
           <svg viewBox="0 0 400 260" aria-hidden="true"><rect width="400" height="260" fill="var(--foam)"/><path d="M0 190c80-30 160 20 240-10s110-40 160-20v100H0z" fill="var(--lagoon)" opacity=".55"/><path d="M0 215c90-25 170 15 250-8s110-30 150-15v68H0z" fill="var(--sea)" opacity=".6"/><path d="M40 40c60 40 120 30 170 70s110 40 160 30" stroke="var(--sun)" stroke-width="8" fill="none" stroke-linecap="round" stroke-dasharray="2 16"/><circle cx="205" cy="105" r="22" fill="var(--coral)"/><circle cx="205" cy="105" r="8" fill="#fff"/><path d="M205 150l-14-26h28z" fill="var(--coral)"/><text x="205" y="182" text-anchor="middle" font-family="Work Sans, sans-serif" font-weight="600" font-size="15" fill="var(--sea-deep)">White River, St. Ann</text></svg>
           <span>Open in Google Maps →</span>
         </a>
+      </div>
+      <figure class="wifi-photo reveal"><img loading="lazy" src="images/photo-18.webp" alt="A framed sign at Atkinson's Fish Pot reading Have a beer and enjoy the WiFi, with a beach, a plate of fish and a Wi-Fi symbol."><figcaption><b>Stay a while, we have Wi-Fi</b><span>Get online while you enjoy your meal.</span></figcaption></figure>
       </div>
     </div>
   </div>
